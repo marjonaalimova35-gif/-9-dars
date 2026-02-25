@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* 1 Static */
+.box1 {
+    width: 300px;
+    height: 200px;
+    background-color: blue;
+
+    position: static;
+    left: 50px;
+    top: 50px;
+}
+/* 2 Relative */
+.box2 {
+    width: 300px;
+    height: 200px;
+    background-color: red;
+
+    position: relative;
+    left: 50px;
+    /* top: 50px; */
+}
+/* 3 Absolute */
+.box3 {
+    width: 300px;
+    height: 200px;
+    border-radius: 5px;
+    position: relative;
+    left: 40%;
+
+    /* Backgraund image - orqa rasm xossalari */
+    background-image: url("./assets/image.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.box3-child {
+    position: absolute;
+    top: 100px;
+    left: 120px;
+}
+/* 4 fixed */
+.box4 {
+    width: 100%;
+    height: 50px;
+    background-color: darkred;
+    text-align: center;
+    color: white;
+
+    position: fixed;
+    top: 0;
+
+    z-index: 100;
+}
+/* 5 Sticky */
+.container {
+    width: 100%;
+    height: 1000px;
+    background-color: gray;
+}
+.container2 {
+    width: 100%;
+    height: 1000px;
+    background-color: darkred;
+}
+
+.box5 {
+    width: 300px;
+    height: 200px;
+    background-color: aqua;
+
+    position: sticky;
+    top: 50px;
+}
+

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9-dars</title>
+    <!-- Css -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <h1>Position-elementlarni sahaifada qanday joylashashini belgilaydi</h1>
+    <ul>
+        <li>static(default)</li>
+        <li>relative</li>
+        <li>absolute</li>
+        <li>fixed</li>
+        <li>sticky</li>
+    </ul>
+    <hr>
+    <!-- 1 Static - default holat bolib oz joyidan siljitib bolmaydi -->
+    <h3>1 - static</h3>
+    <div class="box1">Box 1</div>
+    <hr>
+    <!-- 2 Relative - element oz joytiga nisbatan siljiydi -->
+    <h3>2 - Relative</h3>
+    <div class="box2">Box 2</div>
+    <hr>
+
+    <!-- 3 Absalute - en yaqin (position: relative) bolgan elementga nisbatan joylashadi-->
+    <h3>3 - Absolute</h3>
+    <div class="box3">
+        <button class="box3-child">BoxChild</button>
+    </div>
+    <hr>
+
+    <!-- 4 Fixed - ekranga yopishb turadi, scroll bolsa ham joyidan qimirlamaydi -->
+     <header class="box4">Header</header>
+
+     <!-- 5 Sticky malum bir scroll dan song, ekranga yopishb qoladi huddi fixed kabi -->
+      <section class="container">
+        <div class="box5">card</div>
+      </section>
+      <section class="container2"></section>
+
+</body>
+
+</html>
